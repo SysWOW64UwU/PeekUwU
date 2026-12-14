@@ -7,6 +7,8 @@
         "configured-xpromo-mweb3x_feeds_blocking_xpromo_lo_page_fade",
         "configured-xpromo-0c427757_d9ed_11f1_9811_ba007543fe41",
         "configured-xpromo-0012ad91_d854_11f1_ad0b_d6137c69d48f",
+        "configured-xpromo-98082dd0_f242_11f1_8eea_ceda5af31d1c",
+        "configured-xpromo-cef1bb4c_f22c_11f1_82c9_ca1546e9ee60",
     ];
 
     const SETTINGS_DEFAULTS = { enabled: true, removeAds: true };
