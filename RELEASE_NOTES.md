@@ -1,6 +1,6 @@
-**PeekUwU 1.0.3**
+**PeekUwU 1.0.4**
 
-- removes the new mature-content popup on Firefox Android
+- handles new mature content popups
 
 **What to download**
 
