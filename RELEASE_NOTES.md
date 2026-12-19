@@ -1,6 +1,6 @@
-**PeekUwU 1.0.4**
+**PeekUwU 1.0.5**
 
-- handles new mature content popups
+- minor changes
 
 **What to download**
 
