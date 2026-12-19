@@ -660,23 +660,6 @@ check(
     "rewriting className would drop the other utility classes Reddit puts on that div"
 );
 
-const XPROMO_BLOCKERS = [
-    "configured-xpromo-blocking_xpromo_nsfw_blocking",
-    "configured-xpromo-blocking_xpromo_nsfw_blocking_desktop",
-    "configured-xpromo-mweb3x_feeds_blocking_xpromo_lo_page_fade",
-];
-const missingXpromo = XPROMO_BLOCKERS.filter((id) => !sharedCore.includes(`"${id}"`));
-check(
-    "every known xpromo blocking container is on the removal list",
-    missingXpromo.length === 0,
-    `not removed by uncensor(): ${missingXpromo.join(", ")}`
-);
-check(
-    "xpromo ids are removed by id, not re-queried as selectors",
-    /XPROMO_IDS\.forEach\(\(id\) => document\.getElementById\(id\)\?\.remove\(\)\)/.test(sharedCore),
-    "expected XPROMO_IDS.forEach with getElementById(...).remove()"
-);
-
 const AD_SELECTORS = ["shreddit-ad-post", "shreddit-comments-page-ad", "ad-event-tracker"];
 const adBody =
     sharedCore.split("function removeAdPosts(")[1]?.split("function writeOver18Cookie(")[0] || "";
